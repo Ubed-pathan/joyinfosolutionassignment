@@ -12,9 +12,5 @@ body {
 
 /* small helper */
 .rounded-2xl { border-radius: 1.25rem; }
-
 /* Header container helpers */
-.nav-pill {
-  @apply bg-white rounded-full shadow-sm px-8 md:px-10 py-4;
-}
 
